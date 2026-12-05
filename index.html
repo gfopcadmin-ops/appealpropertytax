@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Property Tax Appeal Calculator — See How Much You Could Save</title>
+<meta name="description" content="Free calculator that estimates how much you'd save by appealing your property tax assessment. Plus a plain-English guide to the appeal process.">
+<link rel="canonical" href="https://appealpropertytax.site/">
+<link rel="stylesheet" href="css/style.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "Property Tax Appeal Calculator",
+  "url": "https://appealpropertytax.site/",
+  "applicationCategory": "FinanceApplication",
+  "operatingSystem": "Any",
+  "description": "Estimates annual property tax savings from a successful assessment appeal.",
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+}
+</script>
+</head>
+<body>
+<header class="site">
+  <div class="wrap">
+    <a class="logo" href="/">Appeal<span>PropertyTax</span></a>
+    <nav>
+      <a href="/how-to-appeal.html">How to appeal</a>
+      <a href="/texas.html">Texas</a>
+      <a href="/california.html">California</a>
+      <a href="/florida.html">Florida</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <h1>Is your property tax bill too high?</h1>
+  <p class="lead">A lot of people never check their assessment. They just pay the bill. But if your county has your house valued higher than it's actually worth, you're overpaying every single year.</p>
+  <p>Run the numbers below. Then read how to fight back — it's more doable than it sounds.</p>
+
+  <div class="card calc">
+    <h2>How much could an appeal save you?</h2>
+
+    <label for="state">State</label>
+    <select id="state"></select>
+    <p class="hint">Picks a typical effective rate for that state. Rates vary by county, so double-check your own.</p>
+
+    <label for="value">Assessed home value ($)</label>
+    <input type="number" id="value" placeholder="e.g. 350000" min="1">
+
+    <div class="row">
+      <div>
+        <label for="rate">Effective tax rate (%)</label>
+        <input type="number" id="rate" step="0.01" placeholder="e.g. 1.63" min="0.01">
+      </div>
+      <div>
+        <label for="reduction">Expected reduction (%)</label>
+        <input type="number" id="reduction" step="0.1" placeholder="e.g. 10" min="0.1">
+      </div>
+    </div>
+    <p class="hint">Reduction = how much you think your assessment should drop. Most successful appeals land in the 5–15% range.</p>
+
+    <button id="calcBtn" type="button">Calculate savings</button>
+
+    <div class="results" id="results">
+      <div class="line"><span>Current annual tax</span><span id="curTax"></span></div>
+      <div class="line"><span>Tax after reduction</span><span id="newTax"></span></div>
+      <div class="line"><span>Annual savings</span><span id="annualSavings"></span></div>
+      <div class="line"><span>10-year savings</span><span id="tenYear"></span></div>
+      <p class="disclaimer">This is a rough estimate. Winning an appeal depends on evidence — recent comparable sales, errors on your assessment card, or condition issues. Not every appeal succeeds, and the reduction is often partial.</p>
+    </div>
+  </div>
+
+  <h2>Why your assessment matters more than the rate</h2>
+  <p>You can't change the mill rate. Your county sets that, and it applies to everyone. What you <em>can</em> push back on is the <strong>assessed value</strong>. If that number is too high, you're taxed on money your house isn't actually worth.</p>
+  <p>That's what an appeal is: you're saying "you valued it wrong, here's my evidence, lower it." No evidence, no reduction. We'll walk through what counts as evidence on the <a href="/how-to-appeal.html">how-to page</a>.</p>
+
+  <h2>Deadlines are the thing people miss</h2>
+  <p>Most counties only let you appeal for a few weeks a year — usually right after notices go out. Miss the window and you're stuck paying the higher bill until next year. Check your state's page:</p>
+  <ul>
+    <li><a href="/texas.html">Texas property tax protest</a> (May 15 deadline, mostly)</li>
+    <li><a href="/california.html">California assessment appeal</a> (county-by-county, but usually Sept 15)</li>
+    <li><a href="/florida.html">Florida property tax appeal</a> (varies, often September)</li>
+  </ul>
+
+  <div class="faq">
+    <h2>Quick answers</h2>
+    <details>
+      <summary>How much does it cost to appeal my property taxes?</summary>
+      <p>Usually free. Filing an informal review with the assessor costs nothing. A formal hearing might have a small filing fee in some counties (often under $50). Hiring an attorney or a fee-based agent is optional — you can do the whole thing yourself with good comps.</p>
+    </details>
+    <details>
+      <summary>What's a realistic reduction?</summary>
+      <p>Most successful appeals knock 5–15% off the assessed value. The rare wins go higher, but that usually means the county made a real error — wrong square footage, a garage that doesn't exist, or comps they ignored.</p>
+    </details>
+    <details>
+      <summary>Will my taxes go up if I appeal?</summary>
+      <p>This is the fear everyone has, and it's mostly unfounded. The assessor can't raise your value just because you appealed. In some jurisdictions a formal hearing can technically re-examine the value, but in practice it almost never goes up — and many states (like California) actually cap how much a hearing can raise it.</p>
+    </details>
+    <details>
+      <summary>Do I need a lawyer?</summary>
+      <p>No. Most appeals are handled by homeowners with a spreadsheet of comps. Lawyers and "tax protest" firms typically take a cut (often 30–50% of first-year savings) and mostly file the same paperwork you can file yourself.</p>
+    </details>
+  </div>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <p>appealpropertytax.site — plain-English help for property tax appeals. Nothing here is legal or tax advice; it's general information. Check with your county assessor for the rules that apply to you.</p>
+  </div>
+</footer>
+
+<script src="js/calculator.js"></script>
+</body>
+</html>
